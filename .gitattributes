@@ -1,0 +1,29 @@
+# Set default behavior to automatically normalize line endings.
+* text=auto
+
+# Explicitly declare text files
+*.css text
+*.html text
+*.js text
+*.json text
+*.md text
+*.txt text
+*.ts text
+*.jsx text
+*.tsx text
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.svg binary
+*.eot binary
+*.ttf binary
+*.woff binary
+*.woff2 binary
+
+# Line ending specific rules
+*.bat text eol=crlf
+*.sh text eol=lf
